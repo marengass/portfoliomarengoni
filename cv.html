@@ -1,0 +1,360 @@
+<!DOCTYPE html><html class="dark" lang="it" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Curriculum Vitae | Gabriele Marengoni</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "on-primary-fixed-variant": "#004883",
+                "on-tertiary-fixed": "#111c2d",
+                "outline": "#8b919d",
+                "on-primary-container": "#003a6b",
+                "on-error": "#690005",
+                "on-surface-variant": "#c1c7d3",
+                "text-primary": "#f1f5f9",
+                "surface-container-high": "#222a3d",
+                "secondary-container": "#00cbe6",
+                "on-secondary-fixed": "#001f25",
+                "error": "#ffb4ab",
+                "secondary-fixed-dim": "#2fd9f4",
+                "surface-container-low": "#131b2e",
+                "on-secondary-fixed-variant": "#004e5a",
+                "on-tertiary-fixed-variant": "#3c475a",
+                "primary": "#a4c9ff",
+                "on-primary": "#00315d",
+                "error-container": "#93000a",
+                "tertiary-fixed": "#d8e3fb",
+                "surface-container-lowest": "#060e20",
+                "surface-card": "#1e293b",
+                "secondary": "#5de6ff",
+                "background": "#0b1326",
+                "secondary-fixed": "#a2eeff",
+                "primary-container": "#60a5fa",
+                "on-surface": "#dae2fd",
+                "inverse-primary": "#0060ac",
+                "border-subtle": "#334155",
+                "on-tertiary": "#263143",
+                "tertiary-container": "#98a3ba",
+                "surface-container-highest": "#2d3449",
+                "text-secondary": "#94a3b8",
+                "on-background": "#dae2fd",
+                "tertiary-fixed-dim": "#bcc7de",
+                "surface-dim": "#0b1326",
+                "on-primary-fixed": "#001c39",
+                "on-error-container": "#ffdad6",
+                "surface-bright": "#31394d",
+                "outline-variant": "#414751",
+                "on-secondary-container": "#00515d",
+                "surface-container": "#171f33",
+                "primary-fixed": "#d4e3ff",
+                "surface": "#0b1326",
+                "inverse-surface": "#dae2fd",
+                "inverse-on-surface": "#283044",
+                "surface-tint": "#a4c9ff",
+                "primary-fixed-dim": "#a4c9ff",
+                "tertiary": "#bcc7de",
+                "on-secondary": "#00363e",
+                "surface-variant": "#2d3449",
+                "on-tertiary-container": "#2e394c"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.125rem",
+                "lg": "0.25rem",
+                "xl": "0.5rem",
+                "full": "0.75rem"
+            },
+            "spacing": {
+                "gutter": "24px",
+                "section-gap": "80px",
+                "card-padding": "32px",
+                "margin-mobile": "16px",
+                "container-max": "1280px",
+                "stack-gap": "16px"
+            },
+            "fontFamily": {
+                "label-sm": ["Inter"],
+                "body-md": ["Inter"],
+                "headline-xl-mobile": ["Inter"],
+                "headline-lg": ["Inter"],
+                "label-md": ["Inter"],
+                "headline-xl": ["Inter"],
+                "body-lg": ["Inter"],
+                "headline-md": ["Inter"]
+            },
+            "fontSize": {
+                "label-sm": ["12px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                "headline-xl-mobile": ["36px", {"lineHeight": "1.1", "fontWeight": "700"}],
+                "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                "label-md": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                "headline-xl": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #0b1326;
+            color: #f1f5f9;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(51, 65, 85, 0.5);
+            transition: all 0.3s ease;
+        }
+        .glass-card:hover {
+            border-color: rgba(93, 230, 255, 0.4);
+            transform: translateY(-2px);
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 24px;
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md selection:bg-secondary/30">
+<!-- TopNavBar -->
+<header class="docked full-width top-0 sticky z-50 bg-surface/90 backdrop-blur-md dark:bg-surface/90 border-b border-outline-variant/30 h-20">
+<nav class="flex justify-between items-center w-full px-gutter h-full max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-primary tracking-tighter">GM</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-label-md text-label-md text-text-secondary dark:text-text-secondary uppercase tracking-widest hover:text-secondary dark:hover:text-secondary transition-all duration-300 cursor-pointer" href="index.html">Home</a>
+<a class="font-label-md text-label-md text-text-secondary dark:text-text-secondary uppercase tracking-widest hover:text-secondary dark:hover:text-secondary transition-all duration-300 cursor-pointer" href="fsl.html">Esperienze FSL</a>
+<a class="font-label-md text-label-md text-primary dark:text-primary border-b-2 border-primary pb-1 cursor-pointer" href="cv.html">Curriculum</a>
+</div>
+<div class="md:hidden">
+<span class="material-symbols-outlined text-primary cursor-pointer">menu</span>
+</div>
+</nav>
+</header>
+<main class="max-w-container-max mx-auto px-gutter py-section-gap">
+<!-- Header Istituzionale -->
+<section class="mb-section-gap animate-fade-in">
+<div class="flex flex-col md:flex-row md:items-end justify-between border-l-4 border-secondary pl-8">
+<div>
+<h1 class="font-headline-xl text-headline-xl text-primary mb-2">Curriculum Vitae</h1>
+<p class="font-body-lg text-body-lg text-text-secondary">Gabriele Marengoni • Nato l'8 giugno 2007</p>
+<div class="flex items-center gap-2 mt-4 text-secondary">
+<span class="material-symbols-outlined" data-icon="school">school</span>
+<span class="font-label-md text-label-md uppercase tracking-wider">Liceo Scientifico "Edoardo Amaldi" (Alzano Lombardo)</span>
+</div>
+</div>
+<div class="mt-8 md:mt-0 text-right">
+<span class="font-label-sm text-label-sm text-text-secondary block mb-1">Indirizzo di Studi</span>
+<span class="font-headline-md text-headline-md text-on-surface">Scienze Applicate</span>
+</div>
+</div>
+</section>
+<div class="bento-grid">
+<!-- Profilo di Indirizzo: Macro-competenze -->
+<div class="col-span-12 glass-card p-card-padding rounded-xl transition-all duration-700 opacity-100 translate-y-0">
+<div class="flex items-center gap-4 mb-6">
+<span class="material-symbols-outlined text-secondary text-4xl" data-icon="biotech">biotech</span>
+<h2 class="font-headline-lg text-headline-lg text-text-primary">Profilo di Indirizzo</h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<div class="p-4 rounded-lg bg-surface-container-low border border-outline-variant/20">
+<h3 class="font-label-md text-label-md text-secondary mb-2 uppercase">Informatica</h3>
+<p class="font-body-md text-body-md text-text-secondary">Sviluppo del pensiero computazionale, programmazione e analisi dati.</p>
+</div>
+<div class="p-4 rounded-lg bg-surface-container-low border border-outline-variant/20">
+<h3 class="font-label-md text-label-md text-secondary mb-2 uppercase">Matematica &amp; Fisica</h3>
+<p class="font-body-md text-body-md text-text-secondary">Modellizzazione scientifica e approccio analitico ai problemi complessi.</p>
+</div>
+<div class="p-4 rounded-lg bg-surface-container-low border border-outline-variant/20">
+<h3 class="font-label-md text-label-md text-secondary mb-2 uppercase">Scienze Naturali</h3>
+<p class="font-body-md text-body-md text-text-secondary">Studio dei fenomeni biologici, chimici e terrestri con metodo sperimentale.</p>
+</div>
+<div class="p-4 rounded-lg bg-surface-container-low border border-outline-variant/20">
+<h3 class="font-label-md text-label-md text-secondary mb-2 uppercase">Problem Solving</h3>
+<p class="font-body-md text-body-md text-text-secondary">Capacità di sintesi e risoluzione critica attraverso strumenti tecnologici.</p>
+</div>
+</div>
+</div>
+<!-- Credito Scolastico -->
+
+<!-- Altre Esperienze PCTO -->
+<div class="col-span-12 glass-card p-card-padding rounded-xl transition-all duration-700 opacity-100 translate-y-0">
+<div class="flex items-center gap-4 mb-8">
+<span class="material-symbols-outlined text-secondary text-4xl" data-icon="work_history">work_history</span>
+<h2 class="font-headline-lg text-headline-lg text-text-primary">Altre Esperienze PCTO</h2>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="border-b border-outline-variant/30">
+<th class="py-4 font-label-md text-label-md text-text-secondary uppercase">Ambito / Ente</th>
+<th class="py-4 font-label-md text-label-md text-text-secondary uppercase text-center">Periodo</th>
+<th class="py-4 font-label-md text-label-md text-text-secondary uppercase text-right">Durata</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/20">
+<tr class="hover:bg-surface-container-high transition-colors group">
+<td class="py-6">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center text-secondary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="sports_volleyball">sports_volleyball</span>
+</div>
+<div>
+<div class="font-headline-md text-headline-md text-text-primary">Volley Bergamo 1991 SRL</div>
+<div class="font-body-md text-body-md text-text-secondary">Esperienza in ambiente sportivo-professionale</div>
+</div>
+</div>
+</td>
+<td class="py-6 font-body-md text-body-md text-text-secondary text-center">A.S. 2023/2024</td>
+<td class="py-6 text-right">
+<span class="inline-block px-4 py-2 rounded-full bg-secondary-container/10 text-secondary font-headline-md text-headline-md">28h</span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-high transition-colors group">
+<td class="py-6">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center text-secondary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="church">church</span>
+</div>
+<div>
+<div class="font-headline-md text-headline-md text-text-primary">Parrocchia S. Martino</div>
+<div class="font-body-md text-body-md text-text-secondary">Ambiente lavorativo e di servizio</div>
+</div>
+</div>
+</td>
+<td class="py-6 font-body-md text-body-md text-text-secondary text-center">A.S. 2023/2024</td>
+<td class="py-6 text-right">
+<span class="inline-block px-4 py-2 rounded-full bg-secondary-container/10 text-secondary font-headline-md text-headline-md">46h</span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-high transition-colors group">
+<td class="py-6">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center text-secondary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="history_edu">history_edu</span>
+</div>
+<div>
+<div class="font-headline-md text-headline-md text-text-primary">Liceo Amaldi</div>
+<div class="font-body-md text-body-md text-text-secondary">Attività di orientamento e formazione in aula</div>
+</div>
+</div>
+</td>
+<td class="py-6 font-body-md text-body-md text-text-secondary text-center">2023 - 2026</td>
+<td class="py-6 text-right">
+<span class="inline-block px-4 py-2 rounded-full bg-secondary-container/10 text-secondary font-headline-md text-headline-md">Ricorrente</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Attività Extrascolastiche -->
+<div class="col-span-12 md:col-span-6 glass-card p-card-padding rounded-xl flex flex-col h-full transition-all duration-700 opacity-100 translate-y-0">
+<div class="flex items-center gap-4 mb-8">
+<span class="material-symbols-outlined text-secondary text-4xl" data-icon="delivery_dining">delivery_dining</span>
+<h2 class="font-headline-lg text-headline-lg text-text-primary">Esperienza Lavorativa</h2>
+</div>
+<div class="flex-grow">
+<div class="mb-4">
+<span class="text-secondary font-label-md text-label-md uppercase tracking-widest">2025 - In Corso</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mt-1">Ristorante Pizzeria Ghiotto</h3>
+<p class="text-text-secondary font-body-md text-body-md">Ranica (BG)</p>
+</div>
+<div class="p-6 rounded-lg bg-surface-container-lowest border border-outline-variant/30">
+<ul class="space-y-4">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary mt-1" data-icon="check_circle">check_circle</span>
+<span class="text-text-secondary font-body-md text-body-md">Addetto alle consegne a domicilio e supporto logistico.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary mt-1" data-icon="check_circle">check_circle</span>
+<span class="text-text-secondary font-body-md text-body-md">Sviluppo di soft skills: gestione del tempo, puntualità e affidabilità.</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="col-span-12 md:col-span-6 glass-card p-card-padding rounded-xl flex flex-col h-full transition-all duration-700 opacity-100 translate-y-0">
+<div class="flex items-center gap-4 mb-8">
+<span class="material-symbols-outlined text-secondary text-4xl" data-icon="surround_sound">surround_sound</span>
+<h2 class="font-headline-lg text-headline-lg text-text-primary">Attività Musicale</h2>
+</div>
+<div class="flex-grow">
+<div class="mb-4">
+<span class="text-secondary font-label-md text-label-md uppercase tracking-widest">2023 - In Corso</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mt-1">Progetto "Musica all'Amaldi"</h3>
+<p class="text-text-secondary font-body-md text-body-md">Staff Tecnico d'Istituto</p>
+</div>
+<div class="p-6 rounded-lg bg-surface-container-lowest border border-outline-variant/30">
+<ul class="space-y-4">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary mt-1" data-icon="check_circle">check_circle</span>
+<span class="text-text-secondary font-body-md text-body-md">Tecnico del suono e fonico per eventi live istituzionali.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary mt-1" data-icon="check_circle">check_circle</span>
+<span class="text-text-secondary font-body-md text-body-md">Gestione strumentazione audio complessa e assistenza tecnica immediata.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary mt-1" data-icon="check_circle">check_circle</span>
+<span class="text-text-secondary font-body-md text-body-md">Capacità di problem solving tecnico in tempo reale sotto pressione.</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-outline-variant/20">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-gutter py-12 max-w-container-max mx-auto gap-stack-gap">
+<div class="text-center md:text-left">
+<div class="font-label-md text-label-md font-semibold text-on-surface mb-2">GABRIELE MARENGONI</div>
+<p class="font-body-md text-body-md text-text-secondary max-w-sm">Portfolio Formativo Istituzionale - Percorso d'Esame di Stato 2025/2026</p>
+</div>
+<div class="flex flex-col items-center md:items-end gap-4">
+<div class="flex gap-6">
+<a class="font-label-sm text-label-sm text-text-secondary hover:text-primary transition-colors duration-300 inline-block" href="#">Privacy Policy</a>
+<a class="font-label-sm text-label-sm text-text-secondary hover:text-primary transition-colors duration-300 inline-block" href="#">Contatti</a>
+<a class="font-label-sm text-label-sm text-text-secondary hover:text-primary transition-colors duration-300 inline-block" href="#">Note Legali</a>
+</div>
+<p class="font-label-sm text-label-sm text-text-secondary opacity-60">© 2025/2026 Percorso d'Esame di Stato</p>
+</div>
+</div>
+</footer>
+<script>
+        // Micro-interactions and subtle scroll effects
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('opacity-100', 'translate-y-0');
+                        entry.target.classList.remove('opacity-0', 'translate-y-4');
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.glass-card').forEach(card => {
+                card.classList.add('opacity-0', 'translate-y-4', 'transition-all', 'duration-700');
+                observer.observe(card);
+            });
+        });
+    </script>
+
+
+</body></html>

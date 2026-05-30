@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="it"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Esperienze FSL | Gabriele Marengoni</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-container": "#003a6b",
+                    "outline": "#8b919d",
+                    "on-primary-fixed-variant": "#004883",
+                    "primary-fixed": "#d4e3ff",
+                    "border-subtle": "#334155",
+                    "surface-dim": "#0b1326",
+                    "on-tertiary-fixed-variant": "#3c475a",
+                    "background": "#0b1326",
+                    "surface-card": "#1e293b",
+                    "surface-container-highest": "#2d3449",
+                    "text-primary": "#f1f5f9",
+                    "on-secondary-fixed-variant": "#004e5a",
+                    "tertiary": "#bcc7de",
+                    "on-background": "#dae2fd",
+                    "surface": "#0b1326",
+                    "secondary-container": "#00cbe6",
+                    "on-tertiary-container": "#2e394c",
+                    "on-primary-fixed": "#001c39",
+                    "inverse-primary": "#0060ac",
+                    "on-tertiary-fixed": "#111c2d",
+                    "surface-variant": "#2d3449",
+                    "surface-container-low": "#131b2e",
+                    "secondary": "#5de6ff",
+                    "surface-container-lowest": "#060e20",
+                    "text-secondary": "#94a3b8",
+                    "tertiary-container": "#98a3ba",
+                    "on-secondary-fixed": "#001f25",
+                    "on-secondary-container": "#00515d",
+                    "on-tertiary": "#263143",
+                    "tertiary-fixed-dim": "#bcc7de",
+                    "tertiary-fixed": "#d8e3fb",
+                    "on-primary": "#00315d",
+                    "surface-container": "#171f33",
+                    "on-error": "#690005",
+                    "error-container": "#93000a",
+                    "surface-container-high": "#222a3d",
+                    "surface-tint": "#a4c9ff",
+                    "surface-bright": "#31394d",
+                    "primary-container": "#60a5fa",
+                    "on-surface": "#dae2fd",
+                    "inverse-surface": "#dae2fd",
+                    "primary": "#a4c9ff",
+                    "error": "#ffb4ab",
+                    "on-secondary": "#00363e",
+                    "inverse-on-surface": "#283044",
+                    "primary-fixed-dim": "#a4c9ff",
+                    "outline-variant": "#414751",
+                    "secondary-fixed": "#a2eeff",
+                    "on-surface-variant": "#c1c7d3",
+                    "on-error-container": "#ffdad6",
+                    "secondary-fixed-dim": "#2fd9f4"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-mobile": "16px",
+                    "container-max": "1280px",
+                    "card-padding": "32px",
+                    "gutter": "24px",
+                    "stack-gap": "16px",
+                    "section-gap": "80px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Inter"],
+                    "headline-xl-mobile": ["Inter"],
+                    "headline-xl": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "body-md": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "label-md": ["Inter"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "headline-xl-mobile": ["36px", {"lineHeight": "1.1", "fontWeight": "700"}],
+                    "headline-xl": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                    "label-md": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .active-tab {
+            border-bottom: 2px solid #a4c9ff;
+            color: #a4c9ff;
+        }
+        .glow-on-hover:hover {
+            box-shadow: 0 0 15px rgba(164, 201, 255, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md selection:bg-primary/30">
+<!-- TopNavBar -->
+<header class="bg-surface/90 dark:bg-surface/90 backdrop-blur-md border-b border-outline-variant/30 docked full-width top-0 sticky z-50">
+<nav class="flex justify-between items-center h-20 px-margin-mobile md:px-gutter max-w-container-max mx-auto w-full">
+<div class="font-headline-lg text-headline-lg font-black text-primary dark:text-primary tracking-tighter">GM</div>
+<div class="hidden md:flex gap-8">
+<a class="font-label-md text-label-md uppercase text-text-secondary dark:text-on-surface-variant hover:text-primary transition-all duration-300" href="index.html">HOME</a>
+<a class="font-label-md text-label-md uppercase text-primary dark:text-primary border-b-2 border-primary pb-1" href="fsl.html">ESPERIENZE FSL</a>
+<a class="font-label-md text-label-md uppercase text-text-secondary dark:text-on-surface-variant hover:text-primary transition-all duration-300" href="cv.html">CURRICULUM</a>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-text-secondary cursor-pointer hover:text-primary transition-colors">terminal</span>
+<span class="material-symbols-outlined text-text-secondary cursor-pointer hover:text-primary transition-colors">account_circle</span>
+<button class="hidden lg:block bg-primary-container text-on-primary-container font-label-md text-label-md px-6 py-2 rounded-lg scale-95 active:scale-90 transition-transform duration-200">
+                    CONTATTAMI
+                </button>
+</div>
+</nav>
+</header>
+<main class="max-w-container-max mx-auto px-margin-mobile md:px-gutter pt-12">
+<!-- Hero Section -->
+<section class="mb-section-gap animate-in fade-in slide-in-from-bottom-4 duration-700">
+<div class="flex flex-col md:flex-row items-end justify-between gap-stack-gap">
+<div class="max-w-3xl">
+<span class="text-primary font-label-md tracking-widest uppercase mb-4 block">Percorsi Competenze Trasversali Orientamento</span>
+<h1 class="font-headline-xl-mobile md:font-headline-xl text-headline-xl-mobile md:text-headline-xl text-text-primary mb-6">
+                        Formazione <span class="text-primary-container">Scuola Lavoro</span>
+</h1>
+<p class="font-body-lg text-body-lg text-text-secondary leading-relaxed">
+                        Un'esperienza formativa di 36 ore presso lo Studio Tecnico Ghilardi, volta a integrare le conoscenze teorico-scientifiche con la prassi operativa del settore amministrativo ed edilizio.
+                    </p>
+</div>
+<div class="bg-surface-container-high border border-outline-variant p-6 rounded-xl flex flex-col items-center justify-center min-w-[160px] glow-on-hover transition-all">
+<span class="text-secondary font-black text-4xl">36</span>
+<span class="font-label-sm text-outline uppercase tracking-tighter">Ore Totali</span>
+<span class="font-label-sm text-outline uppercase tracking-tighter">A.S. 2024/25</span>
+</div>
+</div>
+</section>
+<!-- Company Context -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-section-gap">
+<div class="md:col-span-4 h-full">
+<div class="bg-surface-container-low border border-outline-variant rounded-xl p-card-padding h-full flex flex-col justify-between">
+<div>
+<div class="bg-primary/10 w-12 h-12 rounded-lg flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary">business</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-text-primary mb-2">Studio Tecnico Ghilardi</h3>
+<p class="text-text-secondary font-body-md mb-6">Eccellenza tecnica e gestione immobiliare nel territorio bergamasco.</p>
+</div>
+<div class="space-y-4 pt-6 border-t border-outline-variant/30">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-lg">location_on</span>
+<span class="text-label-md font-label-md text-on-surface-variant">Via Gaetano Valle 25, Alzano Lombardo</span>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-lg">person</span>
+<span class="text-label-md font-label-md text-on-surface-variant">Tutor: Ing. Ghilardi</span>
+</div>
+</div>
+</div>
+</div>
+<div class="md:col-span-8">
+<div class="relative w-full h-[400px] rounded-xl overflow-hidden border border-outline-variant">
+<img alt="Modern Office" class="w-full h-full object-cover grayscale opacity-40" data-alt="A sophisticated wide-angle view of a modern professional architectural or engineering studio. The scene features minimalist workstations with high-end monitors showing technical blueprints, sleek industrial-style lighting, and a palette of charcoal grays and deep slate blues. The atmosphere is quiet, focused, and technologically advanced, emphasizing professional rigor and academic scientific focus." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXdNAdXN8mYGaLEROLyeANO840qyarokXt4OnfMHGBysLk86mC53mggcP3kPeOLLkDwNuvackm-YRWoCNzT1M4n_3c4GDw0aVzARL1FdqBuvXq8J7kwb84Gi6tYfokhIAp34ZeUOluW2NibRNccLguZ-imxG4kIw3SjBHUYM57OiRwqKc5jxboYNxivZKe9SQEgpwHpTGc_0WawRCxZtDmuVsq82_aXa8xKNUOjVeiwRAjEv3GxRSElUG3_qjILKjgc2fYyAWYgT_y"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent"></div>
+<div class="absolute bottom-8 left-8">
+<div class="flex items-center gap-2 px-3 py-1 bg-primary/20 backdrop-blur-sm border border-primary/30 rounded-full mb-3">
+<div class="w-2 h-2 bg-primary rounded-full animate-pulse"></div>
+<span class="text-[10px] font-bold tracking-widest text-primary uppercase">Ambiente Operativo</span>
+</div>
+<h2 class="text-text-primary font-headline-md text-headline-md">Immersione Professionale</h2>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Activities -->
+<section class="mb-section-gap">
+<h2 class="font-headline-lg text-headline-lg text-text-primary mb-8 flex items-center gap-4">
+<span class="w-8 h-1 bg-primary"></span> Ambiti di Attività
+            </h2>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter">
+<!-- Activity 1 -->
+<div class="bg-surface-card border border-outline-variant rounded-xl p-card-padding hover:border-primary/40 transition-all group">
+<div class="flex items-center justify-between mb-8">
+<span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings: 'FILL' 1;">account_balance</span>
+<span class="text-label-sm font-label-sm text-outline px-3 py-1 border border-outline-variant rounded-full uppercase">Settore Amministrativo</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-text-primary mb-4">Amministrazione Condominiale</h3>
+<ul class="space-y-4">
+<li class="flex items-start gap-3 group/item">
+<span class="material-symbols-outlined text-secondary mt-1 transition-transform group-hover/item:translate-x-1">arrow_forward</span>
+<div>
+<strong class="text-on-surface block font-semibold">Burocrazia Istituzionale</strong>
+<p class="text-text-secondary font-body-md">Gestione Codice Fiscale del condominio e adempimenti documentali.</p>
+</div>
+</li>
+<li class="flex items-start gap-3 group/item">
+<span class="material-symbols-outlined text-secondary mt-1 transition-transform group-hover/item:translate-x-1">arrow_forward</span>
+<div>
+<strong class="text-on-surface block font-semibold">Gestione Finanziaria</strong>
+<p class="text-text-secondary font-body-md">Analisi estratti conto bancari e pianificazione rateizzazioni quote.</p>
+</div>
+</li>
+<li class="flex items-start gap-3 group/item">
+<span class="material-symbols-outlined text-secondary mt-1 transition-transform group-hover/item:translate-x-1">arrow_forward</span>
+<div>
+<strong class="text-on-surface block font-semibold">Contabilità Analitica</strong>
+<p class="text-text-secondary font-body-md">Supporto alla redazione del bilancio consuntivo e preventivo.</p>
+</div>
+</li>
+<li class="flex items-start gap-3 group/item">
+<span class="material-symbols-outlined text-secondary mt-1 transition-transform group-hover/item:translate-x-1">arrow_forward</span>
+<div>
+<strong class="text-on-surface block font-semibold">Front Office Specialist</strong>
+<p class="text-text-secondary font-body-md">Comunicazione professionale con i fornitori e gestione segnalazioni.</p>
+</div>
+</li>
+</ul>
+</div>
+<!-- Activity 2 -->
+<div class="bg-surface-card border border-outline-variant rounded-xl p-card-padding hover:border-secondary/40 transition-all group flex flex-col">
+<div class="flex items-center justify-between mb-8">
+<span class="material-symbols-outlined text-secondary text-4xl" style="font-variation-settings: 'FILL' 1;">architecture</span>
+<span class="text-label-sm font-label-sm text-outline px-3 py-1 border border-outline-variant rounded-full uppercase">Settore Tecnico</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-text-primary mb-4">Progettazione Edilizia</h3>
+<div class="flex-grow">
+<p class="text-text-secondary font-body-md mb-6">Studio e osservazione di un caso reale ad alta complessità tecnica:</p>
+<div class="bg-surface-container-highest/30 rounded-lg p-6 border-l-4 border-secondary">
+<div class="flex items-center gap-3 mb-2">
+<span class="material-symbols-outlined text-secondary">factory</span>
+<h4 class="font-semibold text-text-primary">Capannone Industriale - Milano</h4>
+</div>
+<p class="text-text-secondary font-body-md">
+                                Analisi della documentazione tecnica e dei vincoli strutturali per un progetto di riqualificazione industriale nel capoluogo lombardo. Osservazione dei flussi di lavoro tra progettazione e cantiere.
+                            </p>
+</div>
+</div>
+<div class="mt-8 pt-6 border-t border-outline-variant/30 flex gap-4">
+<div class="text-center px-4">
+<span class="block text-secondary font-bold">100%</span>
+<span class="text-[10px] text-outline uppercase">Technical focus</span>
+</div>
+<div class="text-center px-4 border-l border-outline-variant/30">
+<span class="block text-secondary font-bold">CAD</span>
+<span class="text-[10px] text-outline uppercase">Observation</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Skills Section -->
+<section class="mb-section-gap py-section-gap bg-surface-container-lowest rounded-3xl border border-outline-variant/20 px-gutter">
+<div class="text-center max-w-2xl mx-auto mb-12">
+<h2 class="font-headline-lg text-headline-lg text-text-primary mb-4">Competenze Sviluppate</h2>
+<p class="text-text-secondary font-body-md">Trasformazione del metodo scientifico liceale in abilità professionali concrete.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+<!-- Skill 1 -->
+<div class="bg-surface-card border border-outline-variant p-6 rounded-xl text-center group hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-primary mb-4 text-3xl">precision_manufacturing</span>
+<h4 class="font-headline-md text-headline-md text-text-primary mb-2">Precisione</h4>
+<p class="text-label-sm font-label-sm text-outline">Esecuzione rigorosa</p>
+</div>
+<!-- Skill 2 -->
+<div class="bg-surface-card border border-outline-variant p-6 rounded-xl text-center group hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-secondary mb-4 text-3xl">data_exploration</span>
+<h4 class="font-headline-md text-headline-md text-text-primary mb-2">Analisi</h4>
+<p class="text-label-sm font-label-sm text-outline">Esame documentale</p>
+</div>
+<!-- Skill 3 -->
+<div class="bg-surface-card border border-outline-variant p-6 rounded-xl text-center group hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-primary mb-4 text-3xl">forum</span>
+<h4 class="font-headline-md text-headline-md text-text-primary mb-2">Comunicazione</h4>
+<p class="text-label-sm font-label-sm text-outline">Public relations</p>
+</div>
+<!-- Skill 4 -->
+<div class="bg-surface-card border border-outline-variant p-6 rounded-xl text-center group hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-secondary mb-4 text-3xl">bolt</span>
+<h4 class="font-headline-md text-headline-md text-text-primary mb-2">Autonomia</h4>
+<p class="text-label-sm font-label-sm text-outline">Gestione workflow</p>
+</div>
+</div>
+</section>
+<!-- Final Reflection -->
+<section class="mb-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-7">
+<h2 class="font-headline-lg text-headline-lg text-text-primary mb-6">Riflessione Finale</h2>
+<blockquote class="border-l-4 border-primary pl-8 py-2">
+<p class="font-body-lg text-body-lg text-text-secondary italic leading-relaxed">
+                            "L'esperienza presso lo Studio Ghilardi mi ha permesso di osservare come il rigore logico-scientifico acquisito nel percorso liceale trovi un'applicazione immediata nella risoluzione di problemi tecnici e amministrativi complessi. La gestione di un bilancio o l'analisi di un progetto industriale richiedono la medesima attitudine critica e l'accuratezza che applichiamo nelle discipline STEM."
+                        </p>
+<cite class="block mt-4 text-primary font-bold not-italic">— Gabriele Marengoni</cite>
+</blockquote>
+</div>
+<div class="md:col-span-5 relative">
+<div class="aspect-square rounded-2xl overflow-hidden border border-outline-variant">
+<img alt="Student Working" class="w-full h-full object-cover grayscale opacity-60" data-alt="A close-up, artistically composed shot of a student's hands working with a technical pen on a detailed architectural floor plan. A scientific calculator and a laptop with code on screen are visible in the soft-focus background. The lighting is focused and cinematic, using cool blue tones to highlight the intersection of manual technical skill and digital innovation. The aesthetic is clean, professional, and intellectually rigorous." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlFo1oz8Lnn-tBzEOaVicmtipGBUv6GNPf-cMLFpJVYdPtgqxoKPoCKDGPEbYfoOoojtFFFek-2Ofc--1rVluFUy9nf8A7LXBI4YMBwGEY225UQzOhbgn5Ewt456xBUvWMzh7bW2e4lnC-JL8ZSNNM42XGshAlGF-ZemqFmr5CH_zPUXDuYQVHjOCP5KEqX0wCz06wCzln7oPmde967g_5RWFOoHd6QX_yqyXQenLrfIbaDbKRu7e0jERyF8g0bH5jltfd4kpG6hrH"/>
+<div class="absolute inset-0 bg-primary/10 mix-blend-overlay"></div>
+</div>
+<!-- Abstract geometric elements -->
+<div class="absolute -top-4 -right-4 w-24 h-24 border-t-2 border-r-2 border-secondary/40 rounded-tr-3xl"></div>
+<div class="absolute -bottom-4 -left-4 w-24 h-24 border-b-2 border-l-2 border-primary/40 rounded-bl-3xl"></div>
+</div>
+</div>
+</section>
+<!-- Call to action/Navigation -->
+<section class="mb-section-gap flex justify-center gap-6">
+<button class="flex items-center gap-2 text-outline hover:text-primary transition-colors font-label-md" onclick="window.history.back()">
+<span class="material-symbols-outlined">arrow_back</span> TORNA INDIETRO
+            </button>
+<div class="h-6 w-px bg-outline-variant/30"></div>
+<a class="flex items-center gap-2 text-primary hover:underline font-label-md" href="#">
+                VISUALIZZA CURRICULUM <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-border-subtle w-full py-section-gap mt-section-gap">
+<div class="flex flex-col md:flex-row justify-between items-center gap-stack-gap px-margin-mobile max-w-container-max mx-auto w-full">
+<div class="font-headline-md text-headline-md font-bold text-outline opacity-80">GM</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="text-label-sm font-label-sm text-text-secondary dark:text-outline hover:text-secondary transition-colors duration-300" href="#">Privacy Policy</a>
+<a class="text-label-sm font-label-sm text-text-secondary dark:text-outline hover:text-secondary transition-colors duration-300" href="#">Normative PCTO</a>
+<a class="text-label-sm font-label-sm text-text-secondary dark:text-outline hover:text-secondary transition-colors duration-300" href="#">Accessibilità</a>
+</div>
+<div class="text-label-sm font-label-sm text-text-secondary dark:text-on-surface-variant text-center md:text-right">
+                © 2024 Liceo Scientifico Statale - Portfolio Formativo Istituzionale
+            </div>
+</div>
+</footer>
+<script>
+        // Micro-interaction for cards
+        document.querySelectorAll('.bg-surface-card').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.transform = 'translateY(-4px)';
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'translateY(0)';
+            });
+            card.style.transition = 'all 0.3s cubic-bezier(0.4, 0, 0.2, 1)';
+        });
+
+        // Simple scroll animation trigger
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+            observer.observe(section);
+        });
+    </script>
+</body></html>
