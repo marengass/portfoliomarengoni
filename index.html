@@ -1,0 +1,342 @@
+<!DOCTYPE html><html class="dark" lang="it" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Gabriele Marengoni | Portfolio Formativo</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-container": "#98a3ba",
+                    "outline": "#8b919d",
+                    "primary-fixed": "#d4e3ff",
+                    "surface-bright": "#31394d",
+                    "inverse-surface": "#dae2fd",
+                    "on-tertiary": "#263143",
+                    "tertiary-fixed": "#d8e3fb",
+                    "outline-variant": "#414751",
+                    "on-secondary-container": "#00515d",
+                    "secondary-container": "#00cbe6",
+                    "primary-container": "#60a5fa",
+                    "on-secondary-fixed": "#001f25",
+                    "on-background": "#dae2fd",
+                    "on-tertiary-container": "#2e394c",
+                    "on-tertiary-fixed-variant": "#3c475a",
+                    "border-subtle": "#334155",
+                    "secondary-fixed-dim": "#2fd9f4",
+                    "surface-dim": "#0b1326",
+                    "error-container": "#93000a",
+                    "background": "#0b1326",
+                    "primary": "#a4c9ff",
+                    "surface-tint": "#a4c9ff",
+                    "on-error": "#690005",
+                    "on-primary-container": "#003a6b",
+                    "on-tertiary-fixed": "#111c2d",
+                    "inverse-primary": "#0060ac",
+                    "on-error-container": "#ffdad6",
+                    "surface": "#0b1326",
+                    "surface-container-low": "#131b2e",
+                    "primary-fixed-dim": "#a4c9ff",
+                    "on-primary-fixed": "#001c39",
+                    "tertiary": "#bcc7de",
+                    "surface-container": "#171f33",
+                    "surface-container-lowest": "#060e20",
+                    "surface-card": "#1e293b",
+                    "error": "#ffb4ab",
+                    "on-primary-fixed-variant": "#004883",
+                    "surface-container-high": "#222a3d",
+                    "secondary-fixed": "#a2eeff",
+                    "surface-variant": "#2d3449",
+                    "text-secondary": "#94a3b8",
+                    "surface-container-highest": "#2d3449",
+                    "tertiary-fixed-dim": "#bcc7de",
+                    "inverse-on-surface": "#283044",
+                    "on-surface-variant": "#c1c7d3",
+                    "text-primary": "#f1f5f9",
+                    "on-primary": "#00315d",
+                    "on-secondary": "#00363e",
+                    "secondary": "#5de6ff",
+                    "on-secondary-fixed-variant": "#004e5a",
+                    "on-surface": "#dae2fd"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "container-max": "1280px",
+                    "card-padding": "32px",
+                    "gutter": "24px",
+                    "margin-mobile": "16px",
+                    "stack-gap": "16px",
+                    "section-gap": "80px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "label-md": ["Inter"],
+                    "body-md": ["Inter"],
+                    "headline-xl": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "headline-xl-mobile": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-xl": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-sm": ["12px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "headline-xl-mobile": ["36px", {"lineHeight": "1.1", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .glass-card { background: rgba(30, 41, 59, 0.7); backdrop-filter: blur(12px); border: 1px solid rgba(51, 65, 85, 0.5); }
+        .glow-effect:hover { box-shadow: 0 0 20px rgba(93, 230, 255, 0.15); border-color: rgba(93, 230, 255, 0.4); }
+    </style>
+</head>
+<body class="bg-background text-on-surface selection:bg-secondary/30">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/90 dark:bg-surface/90 backdrop-blur-md border-b border-border-subtle">
+<div class="flex justify-between items-center px-margin-mobile md:px-gutter max-w-container-max mx-auto h-20">
+<div class="font-headline-lg text-headline-lg font-bold text-secondary tracking-tighter">GM</div>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="font-label-md text-label-md text-secondary border-b-2 border-secondary pb-1" href="index.html">Home</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors duration-300" href="cv.html">Esperienze FSL</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors duration-300" href="fsl.html">Curriculum</a>
+</nav>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary cursor-pointer hover:opacity-80 transition-transform active:scale-95">account_circle</span>
+<button class="md:hidden text-on-surface">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative flex items-center overflow-hidden min-h-[600px]">
+<div class="absolute inset-0 z-0">
+<div class="absolute top-1/4 -left-20 w-96 h-96 bg-secondary/10 rounded-full blur-[120px]"></div>
+<div class="absolute bottom-1/4 -right-20 w-80 h-80 bg-primary-container/10 rounded-full blur-[100px]"></div>
+<!-- Background Grid Effect -->
+<div class="absolute inset-0 opacity-[0.03]" style="background-image: radial-gradient(#94a3b8 1px, transparent 1px); background-size: 40px 40px;"></div>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-margin-mobile md:px-gutter w-full grid md:grid-cols-12 gap-12 items-center">
+<div class="md:col-span-7 space-y-8">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container border border-border-subtle">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">A.S. 2025/2026</span>
+</div>
+<div>
+<h1 class="font-headline-xl-mobile md:font-headline-xl text-headline-xl-mobile md:text-headline-xl text-text-primary mb-2">
+                            Portfolio Formativo
+                        </h1>
+<h2 class="font-headline-lg text-headline-lg text-secondary opacity-90">
+                            Gabriele Marengoni
+                        </h2>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                        Dalla carriera scolastica alle sfide in azienda.&nbsp;</p><div class="">Una sintesi del mio percorso di maturità.</div><p></p>
+<div class="flex flex-wrap gap-4 pt-4">
+<a class="px-8 py-4 bg-secondary text-on-secondary font-label-md text-label-md rounded-xl hover:bg-secondary-fixed-dim transition-all duration-300 transform hover:-translate-y-1 flex items-center gap-2 shadow-lg shadow-secondary/20" href="fsl.html">
+                            Esperienze FSL
+                            <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+<a class="px-8 py-4 border border-border-subtle text-on-surface font-label-md text-label-md rounded-xl hover:bg-surface-container-high transition-all duration-300 flex items-center gap-2" href="cv.html">
+                            Curriculum Vitae
+                            <span class="material-symbols-outlined text-[20px]">description</span>
+</a>
+</div>
+</div>
+<div class="md:col-span-5 hidden md:block">
+<div class="relative">
+<div class="absolute -inset-4 bg-gradient-to-tr from-secondary/20 to-transparent blur-2xl rounded-full"></div>
+<div class="glass-card p-8 rounded-2xl relative border border-secondary/20 transition-all duration-700 opacity-100 translate-y-0">
+<div class="flex flex-col gap-6">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container-highest flex items-center justify-center border border-border-subtle">
+<span class="material-symbols-outlined text-secondary">school</span>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-outline">ISTITUTO</p>
+<p class="font-body-md text-body-md text-text-primary">Liceo Edoardo Amaldi</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container-highest flex items-center justify-center border border-border-subtle">
+<span class="material-symbols-outlined text-secondary">science</span>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-outline">INDIRIZZO</p>
+<p class="font-body-md text-body-md text-text-primary">Scienze Applicate</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container-highest flex items-center justify-center border border-border-subtle">
+<span class="material-symbols-outlined text-secondary">groups</span>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-outline">CLASSE</p>
+<p class="font-headline-md text-headline-md text-secondary">5G</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Intro Section -->
+
+<!-- Bento Highlights -->
+<section class="bg-surface-container-lowest/50 pb-section-gap py-section-gap">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+<div class="text-center mb-16">
+<h3 class="font-headline-lg text-headline-lg mb-4">Percorso di Maturità</h3>
+<p class="font-label-md text-label-md text-outline uppercase tracking-[0.2em]">Competenze e Traguardi</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- FSL Card -->
+<div class="md:col-span-2 glass-card p-card-padding rounded-3xl relative overflow-hidden group hover:border-secondary/40 transition-all duration-500 opacity-100 translate-y-0 duration-700">
+<div class="absolute top-0 right-0 p-8 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-[120px] text-secondary">business_center</span>
+</div>
+<div class="relative z-10 flex flex-col h-full justify-between gap-8">
+<div>
+<span class="px-3 py-1 rounded bg-secondary/10 text-secondary font-label-sm text-label-sm mb-4 inline-block">EXPERIENCE</span>
+<h4 class="font-headline-lg text-headline-lg mb-4">Formazione Scuola Lavoro</h4>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+                                    Focus sullo Studio Tecnico Ghilardi: gestione amministrativa, contabilità e osservazione tecnica di grandi progetti industriali.
+                                </p>
+</div>
+<a class="text-secondary font-label-md text-label-md flex items-center gap-2 group-hover:translate-x-2 transition-transform" href="fsl.html">
+                                Scopri i dettagli del progetto <span class="material-symbols-outlined">chevron_right</span>
+</a>
+</div>
+</div>
+<!-- Skills Card -->
+<div class="glass-card p-card-padding rounded-3xl border-l-4 border-l-secondary flex flex-col justify-between opacity-100 translate-y-0 transition-all duration-700">
+<div>
+<h4 class="font-headline-md text-headline-md mb-6">Core Skills</h4>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-surface-container-highest rounded-full text-label-sm font-label-sm text-on-surface-variant">Problem Solving</span>
+<span class="px-3 py-1 bg-surface-container-highest rounded-full text-label-sm font-label-sm text-on-surface-variant">Analisi Documentale</span>
+<span class="px-3 py-1 bg-surface-container-highest rounded-full text-label-sm font-label-sm text-on-surface-variant">Informatica</span>
+<span class="px-3 py-1 bg-surface-container-highest rounded-full text-label-sm font-label-sm text-on-surface-variant">Team Working</span>
+<span class="px-3 py-1 bg-surface-container-highest rounded-full text-label-sm font-label-sm text-on-surface-variant">Gestione Tempo</span>
+</div>
+</div>
+<div class="pt-8">
+<div class="flex justify-between text-label-sm font-label-sm mb-2">
+<span class="text-outline">Crescita Personale</span>
+<span class="text-secondary">92%</span>
+</div>
+<div class="w-full h-1 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="w-[92%] h-full bg-secondary"></div>
+</div>
+</div>
+</div>
+<!-- Project Highlight Card -->
+<div class="glass-card p-card-padding rounded-3xl opacity-100 translate-y-0 transition-all duration-700">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-secondary">mic_external_on</span>
+<h4 class="font-label-md text-label-md uppercase tracking-wider">Musica all'Amaldi</h4>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                            Tecnico del suono e fonico: gestione strumentazione audio ed assistenza tecnica live per eventi istituzionali.
+                        </p>
+<div class="flex -space-x-2">
+<div class="w-8 h-8 rounded-full border-2 border-surface-card bg-secondary/40"></div>
+<div class="w-8 h-8 rounded-full border-2 border-surface-card bg-primary-container/40"></div>
+<div class="w-8 h-8 rounded-full border-2 border-surface-card bg-tertiary/40"></div>
+</div>
+</div>
+<!-- CV Quick Access -->
+<div class="md:col-span-2 glass-card p-card-padding rounded-3xl relative group overflow-hidden opacity-100 translate-y-0 transition-all duration-700">
+<div class="absolute inset-0 bg-gradient-to-r from-secondary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="flex flex-col md:flex-row items-center justify-between gap-8 relative z-10">
+<div class="space-y-2">
+<h4 class="font-headline-md text-headline-md">Profilo Completo</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Scarica o visualizza il Curriculum Vitae aggiornato con tutte le certificazioni.</p>
+</div>
+<button class="whitespace-nowrap px-8 py-3 bg-white text-slate-900 font-bold rounded-full hover:scale-105 transition-transform">
+                                Vedi CV 2026
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 mt-section-gap bg-surface-container-low dark:bg-surface-container-low border-t border-border-subtle">
+<div class="flex flex-col md:flex-row justify-between items-center gap-stack-gap px-margin-mobile md:px-gutter max-w-container-max mx-auto">
+<div class="flex flex-col gap-2 text-center md:text-left">
+<div class="font-headline-md text-headline-md text-secondary">GM</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">© 2025/2026 Portfolio Formativo Istituzionale - Liceo Scientifico</p>
+</div>
+<div class="flex gap-8">
+<a class="font-label-sm text-label-sm text-outline hover:text-secondary transition-colors duration-300" href="#">Privacy Policy</a>
+<a class="font-label-sm text-label-sm text-outline hover:text-secondary transition-colors duration-300" href="#">Contatti</a>
+<a class="font-label-sm text-label-sm text-outline hover:text-secondary transition-colors duration-300" href="#">Note Legali</a>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-on-surface-variant hover:text-secondary cursor-pointer transition-colors">hub</span>
+<span class="material-symbols-outlined text-on-surface-variant hover:text-secondary cursor-pointer transition-colors">terminal</span>
+</div>
+</div>
+</footer>
+<script>
+        // Simple scroll interaction for header
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('py-2', 'shadow-2xl');
+                header.classList.remove('h-20');
+            } else {
+                header.classList.remove('py-2', 'shadow-2xl');
+                header.classList.add('h-20');
+            }
+        });
+
+        // Intersection Observer for fade-in animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.glass-card').forEach(el => {
+            el.classList.add('opacity-0', 'translate-y-10', 'transition-all', 'duration-700');
+            observer.observe(el);
+        });
+    </script>
+
+
+
+
+
+
+</body></html>
